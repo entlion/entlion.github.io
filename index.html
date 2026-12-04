@@ -1,0 +1,1282 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hsck精品仓库免破解版_资源仓库分类合集_离线整合包怎么选</title>
+<meta name="description" content="hsck精品仓库免破解版整理仓库类资源分类合集与离线整合包选择思路，含分类入口、版本对比、更新动态、消费指南与常见问答，适合需要按类型查找整合资源、判断版本差异的用户查阅。">
+<meta name="keywords" content="资源仓库分类合集,离线整合包,版本对比,资源目录索引,整合包选择指南">
+<style>
+:root{
+  --ink:#12161d;
+  --ink-2:#2a323d;
+  --ink-3:#4b5665;
+  --muted:#6c788a;
+  --line:#e2e7ee;
+  --line-2:#eef2f7;
+  --bg:#f5f7fa;
+  --panel:#ffffff;
+  --brand:#1f6feb;
+  --brand-d:#0f4fbf;
+  --brand-soft:#e8f0fe;
+  --accent:#ff6b35;
+  --accent-soft:#fff0ea;
+  --ok:#0f9d76;
+  --ok-soft:#e6f7f1;
+  --r-s:6px;
+  --r-m:10px;
+  --r-l:16px;
+  --shadow:0 1px 2px rgba(18,22,29,.05),0 6px 20px rgba(18,22,29,.06);
+  --shadow-s:0 1px 3px rgba(18,22,29,.07);
+  --stick:104px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--stick)}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:4px}
+
+/* ============ 吸顶区 ============ */
+.sticky-wrap{position:sticky;top:0;z-index:60}
+.notice{
+  background:linear-gradient(90deg,#0f2a5c,#173a7a 55%,#1f6feb);
+  color:#dbe7ff;font-size:12.5px;letter-spacing:.2px;
+}
+.notice-in{
+  max-width:1360px;margin:0 auto;padding:7px 20px;
+  display:flex;align-items:center;gap:10px;overflow:hidden;white-space:nowrap;
+}
+.notice-tag{
+  flex:none;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  border-radius:999px;padding:1px 9px;font-size:11.5px;font-weight:600;color:#fff;
+}
+.notice-txt{overflow:hidden;text-overflow:ellipsis}
+.notice-txt b{color:#fff;font-weight:600}
+.notice-in a{color:#fff;font-weight:600;border-bottom:1px dashed rgba(255,255,255,.55);padding-bottom:1px}
+
+.site-head{background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.head-in{
+  max-width:1360px;margin:0 auto;padding:0 20px;height:66px;
+  display:flex;align-items:center;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand-mark{width:34px;height:34px;flex:none}
+.brand-txt{display:flex;flex-direction:column;line-height:1.15}
+.brand-name{font-size:15.5px;font-weight:800;letter-spacing:.2px}
+.brand-sub{font-size:10.5px;color:var(--muted);letter-spacing:1.4px;font-weight:600}
+.head-nav{display:flex;align-items:center;gap:2px;flex:1;overflow-x:auto;scrollbar-width:none}
+.head-nav::-webkit-scrollbar{display:none}
+.head-nav a{
+  padding:8px 11px;border-radius:var(--r-s);font-size:13.5px;color:var(--ink-3);font-weight:500;white-space:nowrap;
+}
+.head-nav a:hover{background:var(--brand-soft);color:var(--brand-d)}
+.head-tools{display:flex;align-items:center;gap:8px;flex:none}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:172px;padding:7px 30px 7px 11px;border:1px solid var(--line);border-radius:999px;
+  background:#f8fafc;font-size:13px;color:var(--ink);transition:.18s;
+}
+.search-box input:focus{background:#fff;border-color:var(--brand);width:200px;outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.12)}
+.search-box .s-ico{position:absolute;right:9px;color:var(--muted);pointer-events:none}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:8px 15px;border-radius:999px;font-size:13px;font-weight:600;
+  border:1px solid transparent;transition:.18s;white-space:nowrap;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 2px 8px rgba(31,111,235,.28)}
+.btn-primary:hover{background:var(--brand-d)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-d)}
+.menu-btn{display:none}
+
+/* ============ 首屏 ============ */
+.hero{
+  background:
+    radial-gradient(900px 320px at 82% -10%,rgba(31,111,235,.16),transparent 62%),
+    radial-gradient(600px 260px at 6% 0%,rgba(255,107,53,.10),transparent 60%),
+    #fff;
+  border-bottom:1px solid var(--line);
+}
+.hero-in{
+  max-width:1360px;margin:0 auto;padding:40px 20px 44px;
+  display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:44px;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:700;letter-spacing:.6px;
+  color:var(--brand-d);background:var(--brand-soft);border:1px solid #d3e3fd;border-radius:999px;padding:3px 11px;
+}
+.hero h1{
+  font-size:clamp(26px,3.3vw,40px);letter-spacing:-.5px;margin:16px 0 14px;font-weight:800;color:var(--ink);
+}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero-lead{color:var(--ink-3);font-size:15.5px;max-width:36em}
+.hero-lead b{color:var(--ink);font-weight:600}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{
+  font-size:12.5px;padding:4px 11px;border-radius:999px;background:#fff;border:1px solid var(--line);
+  color:var(--ink-3);font-weight:500;
+}
+.chip.solid{background:var(--accent-soft);border-color:#ffd9c9;color:#c2410c;font-weight:600}
+.hero-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.hero-stats{display:flex;gap:26px;margin-top:26px;padding-top:20px;border-top:1px dashed var(--line)}
+.hero-stats div{display:flex;flex-direction:column}
+.hero-stats strong{font-size:22px;font-weight:800;letter-spacing:-.5px;color:var(--ink)}
+.hero-stats span{font-size:12px;color:var(--muted)}
+
+/* 首屏视觉：仓库货架构图 */
+.hero-art{position:relative}
+.shelf-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--r-l);padding:18px;box-shadow:var(--shadow);
+}
+.shelf-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.shelf-title{font-size:12.5px;font-weight:700;color:var(--ink-2);letter-spacing:.3px}
+.shelf-dots{display:flex;gap:5px}
+.shelf-dots i{width:7px;height:7px;border-radius:50%;background:var(--line);display:block}
+.shelf-dots i:nth-child(1){background:#ffd0bf}
+.shelf-dots i:nth-child(2){background:#ffe9a8}
+.shelf-dots i:nth-child(3){background:#b9e7d5}
+.shelf-rows{display:flex;flex-direction:column;gap:9px}
+.shelf-row{display:flex;align-items:center;gap:9px}
+.shelf-row .bar{
+  height:26px;border-radius:5px;background:linear-gradient(90deg,var(--brand-soft),#f4f8ff);
+  border:1px solid #e3edfd;flex:1;position:relative;overflow:hidden;
+}
+.shelf-row .bar::after{
+  content:"";position:absolute;inset:0;width:var(--w,50%);
+  background:linear-gradient(90deg,rgba(31,111,235,.28),rgba(31,111,235,.08));
+  border-radius:4px;
+}
+.shelf-row .lbl{font-size:11px;color:var(--muted);width:52px;flex:none;text-align:right;font-weight:600}
+.shelf-foot{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted)}
+.shelf-foot b{color:var(--ok);font-weight:700}
+.art-badge{
+  position:absolute;right:-10px;bottom:-14px;background:var(--ink);color:#fff;border-radius:10px;
+  padding:9px 14px;font-size:12px;font-weight:600;box-shadow:0 8px 22px rgba(18,22,29,.22);
+  display:flex;align-items:center;gap:8px;
+}
+.art-badge i{width:7px;height:7px;border-radius:50%;background:#3ddc97;display:block;box-shadow:0 0 0 3px rgba(61,220,151,.25)}
+
+/* ============ 布局：三栏门户 ============ */
+.wrap{
+  max-width:1360px;margin:0 auto;padding:30px 20px 0;
+  display:grid;grid-template-columns:184px minmax(0,1fr) 264px;gap:26px;align-items:start;
+}
+/* 左频道栏 */
+.side-l{position:sticky;top:calc(var(--stick) + 14px)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-m);box-shadow:var(--shadow-s)}
+.panel-h{
+  padding:11px 14px;border-bottom:1px solid var(--line-2);font-size:12.5px;font-weight:800;
+  letter-spacing:.5px;color:var(--ink-2);display:flex;align-items:center;justify-content:space-between;
+}
+.panel-h span{font-size:11px;color:var(--muted);font-weight:600}
+.chan-list{padding:7px}
+.chan-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:6px;
+  padding:7px 9px;border-radius:var(--r-s);font-size:13.5px;color:var(--ink-2);font-weight:500;
+}
+.chan-list a:hover{background:var(--brand-soft);color:var(--brand-d)}
+.chan-list a.active{background:var(--brand-soft);color:var(--brand-d);font-weight:700}
+.chan-list a em{font-style:normal;font-size:11px;color:var(--muted);font-weight:500}
+.chan-list a.active em{color:var(--brand)}
+.side-note{margin-top:14px;padding:13px 14px;background:linear-gradient(160deg,#f8fbff,#eef4ff);border:1px solid #dde9fb;border-radius:var(--r-m)}
+.side-note h4{font-size:12.5px;margin-bottom:6px;color:var(--ink-2)}
+.side-note p{font-size:12px;color:var(--ink-3);line-height:1.65}
+.side-note a{display:inline-block;margin-top:8px;font-size:12px;font-weight:700;color:var(--brand-d)}
+
+/* 主栏 */
+.main-col{display:flex;flex-direction:column;gap:26px;min-width:0}
+section.block{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-m);box-shadow:var(--shadow-s);overflow:hidden;scroll-margin-top:var(--stick)}
+.block-h{
+  padding:16px 20px 14px;border-bottom:1px solid var(--line-2);
+  display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap;
+}
+.block-h .t{display:flex;flex-direction:column;gap:3px}
+.block-h h2{font-size:17.5px;letter-spacing:-.2px;display:flex;align-items:center;gap:9px}
+.block-h h2::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--brand);display:block}
+.block-h .sub{font-size:12.5px;color:var(--muted);padding-left:13px}
+.block-h .more{font-size:12.5px;font-weight:600;color:var(--brand-d)}
+.block-h .more:hover{text-decoration:underline}
+.block-b{padding:20px}
+
+/* 概览 */
+.overview p{color:var(--ink-2);font-size:14.5px;line-height:1.85}
+.overview p + p{margin-top:12px}
+.overview .kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:16px}
+.kv-item{background:#f8fafc;border:1px solid var(--line-2);border-radius:var(--r-s);padding:10px 12px}
+.kv-item strong{display:block;font-size:13px;color:var(--ink)}
+.kv-item span{font-size:11.5px;color:var(--muted)}
+
+/* 卡片网格 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:16px}
+.card{
+  border:1px solid var(--line);border-radius:var(--r-m);overflow:hidden;background:#fff;
+  display:flex;flex-direction:column;transition:.18s;
+}
+.card:hover{border-color:#bcd4fb;box-shadow:var(--shadow);transform:translateY(-2px)}
+.card-thumb{position:relative;aspect-ratio:4/3;background:var(--line-2);overflow:hidden}
+.card-thumb img{width:100%;height:100%;object-fit:cover}
+.card-thumb .tag-tl{
+  position:absolute;left:9px;top:9px;background:rgba(18,22,29,.78);color:#fff;
+  font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;backdrop-filter:blur(3px);
+}
+.card-body{padding:12px 13px 13px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card-body h3{font-size:14.5px;line-height:1.45;letter-spacing:-.1px}
+.card-body .desc{font-size:12.5px;color:var(--ink-3);line-height:1.68;flex:1}
+.tagline{display:flex;flex-wrap:wrap;gap:5px}
+.tag{font-size:11px;padding:2px 7px;border-radius:4px;background:#f1f5f9;color:var(--ink-3);font-weight:500}
+.tag.b{background:var(--brand-soft);color:var(--brand-d)}
+.tag.o{background:var(--accent-soft);color:#c2410c}
+.tag.g{background:var(--ok-soft);color:#0b7a5b}
+.card-foot{display:flex;align-items:center;justify-content:space-between;font-size:11.5px;color:var(--muted);border-top:1px dashed var(--line-2);padding-top:8px}
+.card-foot .hot{color:var(--accent);font-weight:700}
+.score{font-weight:800;color:var(--ink);font-size:13px}
+
+/* 最新更新列表 */
+.upd-list{display:flex;flex-direction:column}
+.upd-item{
+  display:grid;grid-template-columns:62px minmax(0,1fr) auto;gap:14px;align-items:center;
+  padding:12px 0;border-bottom:1px dashed var(--line-2);
+}
+.upd-item:last-child{border-bottom:0;padding-bottom:0}
+.upd-item:first-child{padding-top:0}
+.upd-time{font-size:11.5px;color:var(--muted);font-weight:600;letter-spacing:.2px}
+.upd-main h4{font-size:14px;font-weight:700;margin-bottom:2px}
+.upd-main p{font-size:12.5px;color:var(--ink-3);line-height:1.6}
+.upd-badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.upd-badge.new{background:var(--brand-soft);color:var(--brand-d)}
+.upd-badge.hot{background:var(--accent-soft);color:#c2410c}
+.upd-badge.fix{background:var(--ok-soft);color:#0b7a5b}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.cat-item{
+  border:1px solid var(--line);border-radius:var(--r-s);padding:12px 13px;background:#fff;
+  display:flex;flex-direction:column;gap:3px;transition:.16s;
+}
+.cat-item:hover{border-color:var(--brand);background:#fbfdff}
+.cat-item strong{font-size:13.5px}
+.cat-item span{font-size:11.5px;color:var(--muted)}
+
+/* 深度解析 */
+.deep h3{font-size:15px;margin:18px 0 8px;color:var(--ink);padding-left:11px;position:relative}
+.deep h3::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:3px;border-radius:2px;background:var(--accent)}
+.deep h3:first-child{margin-top:0}
+.deep p{font-size:14px;color:var(--ink-2);line-height:1.85}
+.deep ul{margin:10px 0 0;display:flex;flex-direction:column;gap:7px}
+.deep li{font-size:13.5px;color:var(--ink-2);padding-left:18px;position:relative;line-height:1.7}
+.deep li::before{content:"";position:absolute;left:4px;top:9px;width:5px;height:5px;border-radius:50%;background:var(--brand)}
+.deep li b{color:var(--ink);font-weight:700}
+.callout{
+  margin-top:16px;padding:13px 15px;background:#f8fbff;border:1px solid #dde9fb;border-left:3px solid var(--brand);
+  border-radius:var(--r-s);font-size:13.5px;color:var(--ink-2);line-height:1.75;
+}
+
+/* 体验指南 步骤 */
+.steps{display:flex;flex-direction:column;gap:0}
+.step{display:grid;grid-template-columns:38px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:1px dashed var(--line-2)}
+.step:last-child{border-bottom:0;padding-bottom:0}
+.step:first-child{padding-top:0}
+.step-no{
+  width:30px;height:30px;border-radius:50%;background:var(--brand-soft);color:var(--brand-d);
+  display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;
+}
+.step h4{font-size:14px;margin-bottom:3px}
+.step p{font-size:13px;color:var(--ink-3);line-height:1.72}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:8px}
+details.fq{border:1px solid var(--line);border-radius:var(--r-s);background:#fff;overflow:hidden}
+details.fq[open]{border-color:#bcd4fb;background:#fcfdff}
+details.fq summary{
+  padding:12px 40px 12px 14px;font-size:14px;font-weight:600;cursor:pointer;position:relative;list-style:none;
+}
+details.fq summary::-webkit-details-marker{display:none}
+details.fq summary::after{
+  content:"+";position:absolute;right:14px;top:50%;transform:translateY(-50%);
+  font-size:17px;color:var(--brand);font-weight:400;line-height:1;
+}
+details.fq[open] summary::after{content:"−"}
+details.fq .ans{padding:0 14px 13px;font-size:13.5px;color:var(--ink-3);line-height:1.8}
+
+/* 评论 */
+.cm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.cm{border:1px solid var(--line-2);border-radius:var(--r-s);padding:12px 13px;background:#fdfdfe}
+.cm-top{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.avatar{
+  width:26px;height:26px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;
+  font-size:11.5px;font-weight:800;color:#fff;letter-spacing:.5px;
+}
+.cm-name{font-size:12.5px;font-weight:700;color:var(--ink-2)}
+.cm-time{font-size:11px;color:var(--muted);margin-left:auto}
+.cm p{font-size:12.8px;color:var(--ink-3);line-height:1.72}
+.cm p b{color:var(--ink);font-weight:600}
+
+/* 资讯 */
+.news-list{display:flex;flex-direction:column;gap:14px}
+.news-item{display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px;align-items:start}
+.news-item img{width:132px;height:88px;object-fit:cover;border-radius:var(--r-s);border:1px solid var(--line-2)}
+.news-item h4{font-size:14px;margin-bottom:4px;line-height:1.5}
+.news-item h4:hover{color:var(--brand-d)}
+.news-meta{font-size:11.5px;color:var(--muted);margin-bottom:4px}
+.news-item p{font-size:12.8px;color:var(--ink-3);line-height:1.68}
+
+/* 相关推荐 标签索引 */
+.rel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:9px}
+.rel-item{
+  display:flex;align-items:center;gap:9px;padding:9px 11px;border:1px solid var(--line);
+  border-radius:var(--r-s);font-size:13px;font-weight:500;color:var(--ink-2);background:#fff;
+}
+.rel-item:hover{border-color:var(--brand);color:var(--brand-d);background:#fbfdff}
+.rel-item i{
+  font-style:normal;flex:none;width:20px;height:20px;border-radius:5px;background:var(--brand-soft);color:var(--brand-d);
+  display:flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:800;
+}
+
+/* 榜单 */
+.rank-list{display:flex;flex-direction:column}
+.rank{display:grid;grid-template-columns:26px minmax(0,1fr) 74px;gap:11px;align-items:center;padding:10px 0;border-bottom:1px dashed var(--line-2)}
+.rank:last-child{border-bottom:0;padding-bottom:0}
+.rank:first-child{padding-top:0}
+.rank-no{font-size:13px;font-weight:800;color:var(--muted);text-align:center}
+.rank:nth-child(1) .rank-no{color:#e8590c}
+.rank:nth-child(2) .rank-no{color:#d97706}
+.rank:nth-child(3) .rank-no{color:#0f9d76}
+.rank h4{font-size:13.5px}
+.rank p{font-size:11.5px;color:var(--muted)}
+.rank-bar{height:6px;border-radius:3px;background:var(--line-2);overflow:hidden}
+.rank-bar i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,var(--brand),#6aa4ff)}
+
+/* 右辅助栏 */
+.side-r{position:sticky;top:calc(var(--stick) + 14px);display:flex;flex-direction:column;gap:16px}
+.mini-list{padding:6px 8px}
+.mini-list a{display:flex;gap:8px;padding:7px 6px;border-radius:var(--r-s);font-size:12.8px;color:var(--ink-2);align-items:flex-start}
+.mini-list a:hover{background:#f6f9ff;color:var(--brand-d)}
+.mini-list .n{flex:none;font-size:11px;font-weight:800;color:var(--muted);width:14px;text-align:center;line-height:1.9}
+.mini-list a:nth-child(1) .n,.mini-list a:nth-child(2) .n,.mini-list a:nth-child(3) .n{color:var(--accent)}
+.mini-list .tx{display:flex;flex-direction:column;gap:1px;min-width:0}
+.mini-list .tx span{font-size:11px;color:var(--muted)}
+.feed{padding:8px 12px 12px;display:flex;flex-direction:column;gap:9px}
+.feed-row{display:flex;gap:8px;font-size:12.3px;color:var(--ink-3);line-height:1.55}
+.feed-row i{flex:none;width:5px;height:5px;border-radius:50%;background:var(--brand);margin-top:7px}
+.feed-row b{color:var(--ink);font-weight:600}
+.side-cta{padding:15px;background:linear-gradient(155deg,#12233f,#1c3f78);border-radius:var(--r-m);color:#dbe7ff}
+.side-cta h4{font-size:13.5px;color:#fff;margin-bottom:5px}
+.side-cta p{font-size:12px;line-height:1.65;color:#a8c2e8}
+.side-cta a{display:inline-block;margin-top:10px;font-size:12px;font-weight:700;color:#fff;background:rgba(255,255,255,.16);padding:5px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.24)}
+.side-cta a:hover{background:rgba(255,255,255,.26)}
+
+/* 搜索结果反馈 */
+.sr-state{display:none;padding:12px 14px;margin-bottom:14px;border-radius:var(--r-s);font-size:13px;font-weight:600;background:#fff8ea;border:1px solid #ffe2b0;color:#a35c00}
+.sr-state.on{display:block}
+[data-hide="1"]{display:none !important}
+
+/* 页尾 */
+.site-foot{margin-top:38px;background:#0f1725;color:#9db0c8;padding:38px 0 0;font-size:13px}
+.foot-in{max-width:1360px;margin:0 auto;padding:0 20px;display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:32px}
+.foot-brand .brand-name{color:#fff;font-size:15px}
+.foot-brand .brand-sub{color:#63799a}
+.foot-brand p{margin-top:12px;font-size:12.5px;line-height:1.8;color:#8397b1;max-width:30em}
+.foot-col h5{font-size:12.5px;color:#fff;margin-bottom:10px;font-weight:700;letter-spacing:.4px}
+.foot-col ul{display:flex;flex-direction:column;gap:7px}
+.foot-col a{font-size:12.5px;color:#9db0c8}
+.foot-col a:hover{color:#fff}
+.foot-bar{
+  max-width:1360px;margin:30px auto 0;padding:16px 20px 22px;border-top:1px solid #1e2b3f;
+  display:flex;flex-wrap:wrap;gap:10px 22px;justify-content:space-between;font-size:12px;color:#6d829c;
+}
+.foot-bar .disc{max-width:60em;line-height:1.7}
+
+/* 响应式 */
+@media (max-width:1180px){
+  .wrap{grid-template-columns:170px minmax(0,1fr);}
+  .side-r{position:static;grid-column:1 / -1;flex-direction:row;flex-wrap:wrap}
+  .side-r > *{flex:1 1 280px}
+}
+@media (max-width:1024px){
+  :root{--stick:100px}
+  .head-in{gap:14px}
+  .head-nav{display:none}
+  .head-nav.open{
+    display:flex;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    padding:10px 16px;flex-wrap:wrap;box-shadow:var(--shadow);z-index:70;
+  }
+  .head-nav.open a{padding:8px 12px}
+  .menu-btn{display:inline-flex}
+  .site-head{position:relative}
+  .hero-in{grid-template-columns:1fr;gap:34px;padding:32px 20px 38px}
+  .hero-art{max-width:520px}
+  .wrap{grid-template-columns:minmax(0,1fr)}
+  .side-l{position:static;display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start}
+  .side-l > .panel{flex:1 1 260px}
+  .side-note{margin-top:0;flex:1 1 240px}
+  .foot-in{grid-template-columns:1fr 1fr;gap:26px}
+}
+@media (max-width:740px){
+  :root{--stick:96px}
+  body{font-size:14.5px}
+  .notice-in{padding:6px 14px;font-size:11.5px}
+  .head-in{padding:0 14px;height:60px}
+  .brand-sub{display:none}
+  .search-box input{width:120px}
+  .search-box input:focus{width:140px}
+  .hero-in{padding:26px 14px 32px}
+  .hero h1{font-size:25px}
+  .hero-stats{gap:18px;flex-wrap:wrap}
+  .wrap{padding:20px 14px 0;gap:18px}
+  .block-b{padding:16px}
+  .block-h{padding:14px 16px 12px}
+  .card-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+  .upd-item{grid-template-columns:minmax(0,1fr) auto;gap:8px}
+  .upd-time{grid-column:1 / -1;font-size:11px}
+  .news-item{grid-template-columns:100px minmax(0,1fr);gap:11px}
+  .news-item img{width:100px;height:70px}
+  .cm-grid,.rel-grid,.cat-grid{grid-template-columns:1fr 1fr}
+  .foot-in{grid-template-columns:1fr;gap:22px}
+  .foot-bar{flex-direction:column;gap:8px}
+  .art-badge{right:0;bottom:-10px}
+}
+@media (max-width:400px){
+  .cm-grid,.rel-grid,.cat-grid{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶：公告条 + 页头 -->
+<div class="sticky-wrap">
+  <div class="notice">
+    <div class="notice-in">
+      <span class="notice-tag">更新</span>
+      <span class="notice-txt">本周新增 <b>12 个</b> 仓库分类合集条目，“离线整合包”专区补充 4 份版本说明，<b>速通工具类</b>目录已重新归档。</span>
+      <a href="#updates">查看更新明细</a>
+    </div>
+  </div>
+
+  <header class="site-head">
+    <div class="head-in">
+      <a class="brand" href="#top" aria-label="hsck精品仓库免破解版 首页">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="36" height="36" rx="9" fill="#1f6feb"/>
+          <rect x="10" y="11" width="20" height="4" rx="2" fill="#fff" opacity=".92"/>
+          <rect x="10" y="18" width="13" height="4" rx="2" fill="#fff" opacity=".62"/>
+          <rect x="10" y="25" width="17" height="4" rx="2" fill="#fff" opacity=".38"/>
+          <circle cx="29" cy="27" r="4" fill="#ff6b35"/>
+        </svg>
+        <span class="brand-txt">
+          <span class="brand-name">hsck精品仓库免破解版</span>
+          <span class="brand-sub">HSCK REPO INDEX</span>
+        </span>
+      </a>
+
+      <nav class="head-nav" id="headNav" aria-label="主题导航">
+        <a href="#overview">领域概览</a>
+        <a href="#picks">精选合集</a>
+        <a href="#updates">最新更新</a>
+        <a href="#cats">分类入口</a>
+        <a href="#deep">深度解析</a>
+        <a href="#guide">挑选指南</a>
+        <a href="#faq">常见问答</a>
+        <a href="#rank">仓库榜单</a>
+      </nav>
+
+      <div class="head-tools">
+        <div class="search-box">
+          <input type="search" id="siteSearch" placeholder="搜索合集 / 分类" aria-label="站内查找合集或分类" autocomplete="off">
+          <svg class="s-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <a class="btn btn-ghost" href="#cats">分类导航</a>
+        <button class="btn btn-ghost menu-btn" id="menuBtn" aria-expanded="false" aria-controls="headNav">菜单</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<!-- 首屏 -->
+<main id="top">
+<section class="hero">
+  <div class="hero-in">
+    <div>
+      <span class="eyebrow">资源仓库 · 分类索引 · 版本对照</span>
+      <h1>hsck精品仓库免破解版</h1>
+      <p class="hero-lead">
+        把分散在论坛、网盘和群文件里的仓库类资源，按<b>类型、用途和更新节奏</b>重新归档成一份可读的目录。
+        这里收录影视档案、工具整合包、素材库、速通资源、知识问答集与创作模板六个方向，每一条都写明<b>它是什么、适合谁、后续维护到哪一步</b>，
+        方便你在下载之前先判断值不值得留。
+      </p>
+      <div class="hero-meta">
+        <span class="chip solid">本周新增 12 条</span>
+        <span class="chip">6 个主分类</span>
+        <span class="chip">版本说明 4 份</span>
+        <span class="chip">离线整合包 38 个</span>
+      </div>
+      <div class="hero-acts">
+        <a class="btn btn-primary" href="#picks">浏览精选合集</a>
+        <a class="btn btn-ghost" href="#guide">先看挑选指南</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>1,286</strong><span>归档条目</span></div>
+        <div><strong>38</strong><span>离线整合包</span></div>
+        <div><strong>每周三</strong><span>目录同步日</span></div>
+      </div>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <div class="shelf-card">
+        <div class="shelf-top">
+          <span class="shelf-title">仓库分区占用概览</span>
+          <span class="shelf-dots"><i></i><i></i><i></i></span>
+        </div>
+        <div class="shelf-rows">
+          <div class="shelf-row"><span class="lbl">影视档案</span><span class="bar" style="--w:82%"></span></div>
+          <div class="shelf-row"><span class="lbl">工具整合</span><span class="bar" style="--w:64%"></span></div>
+          <div class="shelf-row"><span class="lbl">素材库</span><span class="bar" style="--w:73%"></span></div>
+          <div class="shelf-row"><span class="lbl">速通资源</span><span class="bar" style="--w:41%"></span></div>
+          <div class="shelf-row"><span class="lbl">创作模板</span><span class="bar" style="--w:55%"></span></div>
+          <div class="shelf-row"><span class="lbl">问答集</span><span class="bar" style="--w:36%"></span></div>
+        </div>
+        <div class="shelf-foot">
+          <span>目录同步：2026-11-29</span>
+          <span><b>校验通过</b> 96%</span>
+        </div>
+      </div>
+      <div class="art-badge"><i></i>本周 12 条已归档</div>
+    </div>
+  </div>
+</section>
+
+<!-- 三栏主体 -->
+<div class="wrap">
+
+  <!-- 左频道栏 -->
+  <aside class="side-l" aria-label="频道索引">
+    <div class="panel">
+      <div class="panel-h">频道索引 <span>6 类</span></div>
+      <nav class="chan-list" aria-label="频道分类">
+        <a class="active" href="#picks">影视档案 <em>326</em></a>
+        <a href="#picks">工具整合包 <em>214</em></a>
+        <a href="#picks">设计素材库 <em>198</em></a>
+        <a href="#picks">速通资源 <em>87</em></a>
+        <a href="#picks">知识问答集 <em>141</em></a>
+        <a href="#picks">创作模板 <em>163</em></a>
+        <a href="#cats">版本对照库 <em>72</em></a>
+        <a href="#updates">更新日志 <em>每周</em></a>
+        <a href="#rank">仓库榜单 <em>TOP10</em></a>
+      </nav>
+    </div>
+    <div class="side-note">
+      <h4>从哪条开始看</h4>
+      <p>第一次接触仓库类目录，建议先看「影视档案 · 分类合集」和「工具整合包 · 版本对照」，这两条最容易判断质量。</p>
+      <a href="#guide">打开挑选指南 →</a>
+    </div>
+  </aside>
+
+  <!-- 主内容 -->
+  <div class="main-col">
+    <div class="sr-state" id="srState" role="status" aria-live="polite"></div>
+
+    <!-- 1 领域概览 -->
+    <section class="block" id="overview">
+      <div class="block-h">
+        <div class="t">
+          <h2>仓库类资源都在收什么</h2>
+          <span class="sub">影视档案、工具整合、素材库、速通资源、问答集与创作模板</span>
+        </div>
+        <a class="more" href="#deep">看类型差异 →</a>
+      </div>
+      <div class="block-b overview">
+        <p>
+          仓库类资源的共同点，是把「一次性找到的东西」整理成「可以反复取用的结构」。hsck精品仓库免破解版收录的条目，大致分成六个方向：
+          影视档案方向以剧集、纪录片、影史片单为主，强调画质版本与字幕匹配；工具整合包方向以绿色版、便携版、免安装包为主，强调依赖完整与运行环境说明；
+          设计素材库方向包含字体、图标、模板与纹理，强调授权范围；速通资源、知识问答集和创作模板则更偏「方法论 + 现成材料」的组合。
+        </p>
+        <p>
+          当前值得关注的变化有三个：一是整合包从「大而全」转向「按用途拆分」，比如把剪辑、转码、字幕三件事拆成三个独立小包；
+          二是版本对照成为筛选门槛，同一个资源往往有轻量版、完整版、长期维护版三条线；三是目录开始标注<b>最后校验时间</b>，
+          超过半年的条目会被降权。这些变化直接影响你该先看哪一类。
+        </p>
+        <div class="kv">
+          <div class="kv-item"><strong>影视档案 326 条</strong><span>含 4K 修复版与字幕包</span></div>
+          <div class="kv-item"><strong>工具整合包 214 条</strong><span>便携版占 61%</span></div>
+          <div class="kv-item"><strong>素材库 198 条</strong><span>可商用标注 132 条</span></div>
+          <div class="kv-item"><strong>版本对照库 72 组</strong><span>覆盖主流整合包</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 精选合集 -->
+    <section class="block" id="picks">
+      <div class="block-h">
+        <div class="t">
+          <h2>精选合集</h2>
+          <span class="sub">按可读性与维护状态挑出的 8 个条目</span>
+        </div>
+        <a class="more" href="#rank">看完整榜单 →</a>
+      </div>
+      <div class="block-b">
+        <div class="card-grid">
+
+          <article class="card" data-key="深海异常信号档案 影视档案 纪录片 悬疑">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/hsck-shenhai47/400/300" width="400" height="300" loading="lazy" alt="深海异常信号档案纪录片封面">
+              <span class="tag-tl">影视档案</span>
+            </div>
+            <div class="card-body">
+              <h3>深海异常信号档案</h3>
+              <div class="tagline"><span class="tag b">纪录片</span><span class="tag">悬疑</span><span class="tag">4K 修复</span></div>
+              <p class="desc">六集海洋声学调查记录，附原版字幕与中英对照时间轴。档案包内提供两版画质，适合做音画资料对比。</p>
+              <div class="card-foot"><span class="hot">热度 9,420</span><span class="score">9.1</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-key="便携剪辑整合包 工具整合 免安装 剪辑">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/hsck-bianji12/400/300" width="400" height="300" loading="lazy" alt="便携剪辑整合包界面截图">
+              <span class="tag-tl">工具整合</span>
+            </div>
+            <div class="card-body">
+              <h3>便携剪辑整合包 · 轻量线</h3>
+              <div class="tagline"><span class="tag b">免安装</span><span class="tag">剪辑</span><span class="tag">依赖完整</span></div>
+              <p class="desc">把解码器、字幕工具和转码模块分开打包，解压即用。适合只在临时设备上处理短片的人，说明书标注了每个模块的占用。</p>
+              <div class="card-foot"><span class="hot">热度 8,760</span><span class="score">8.8</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-key="影史片单合集 影视档案 片单 修复版">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/hsck-piandan08/400/300" width="400" height="300" loading="lazy" alt="影史片单合集封面构图">
+              <span class="tag-tl">影视档案</span>
+            </div>
+            <div class="card-body">
+              <h3>影史片单合集 · 1960—2000</h3>
+              <div class="tagline"><span class="tag b">片单</span><span class="tag">修复版</span><span class="tag">字幕匹配</span></div>
+              <p class="desc">按年代整理的 120 部片单，每条标注了现存最佳版本与常见字幕错位点，适合按主题补片时做参照。</p>
+              <div class="card-foot"><span class="hot">热度 7,310</span><span class="score">8.9</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-key="图标素材库 设计素材 可商用 图标">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/hsck-tubiao23/400/300" width="400" height="300" loading="lazy" alt="图标素材库线框图标预览">
+              <span class="tag-tl">素材库</span>
+            </div>
+            <div class="card-body">
+              <h3>线性图标素材库 · 可商用版</h3>
+              <div class="tagline"><span class="tag b">可商用</span><span class="tag">SVG</span><span class="tag">图标</span></div>
+              <p class="desc">1,400 枚统一描边的矢量图标，附授权说明与命名规范。同一套图标覆盖网页、移动端和演示文稿三种尺寸。</p>
+              <div class="card-foot"><span class="hot">热度 6,940</span><span class="score">8.6</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-key="速通路线档案 速通资源 路线 计时">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/hsck-sutong31/400/300" width="400" height="300" loading="lazy" alt="速通路线档案分段时间轴">
+              <span class="tag-tl">速通资源</span>
+            </div>
+            <div class="card-body">
+              <h3>速通路线档案 · 分段计时版</h3>
+              <div class="tagline"><span class="tag b">路线</span><span class="tag">计时</span><span class="tag">分段说明</span></div>
+              <p class="desc">把整条路线拆成 9 个分段，每段给出关键操作与容错区间。适合已经能通关、想压缩时间的人逐段对照。</p>
+              <div class="card-foot"><span class="hot">热度 5,880</span><span class="score">8.4</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-key="知识问答集 问答集 冷知识 索引">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/hsck-wenda55/400/300" width="400" height="300" loading="lazy" alt="知识问答集条目索引页面">
+              <span class="tag-tl">问答集</span>
+            </div>
+            <div class="card-body">
+              <h3>知识问答集 · 冷知识 600 条</h3>
+              <div class="tagline"><span class="tag b">问答集</span><span class="tag">冷知识</span><span class="tag">索引</span></div>
+              <p class="desc">按主题归类的 600 条问答，每条附一句出处提示。适合做选题、写稿或播客提纲时快速检索。</p>
+              <div class="card-foot"><span class="hot">热度 5,420</span><span class="score">8.2</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-key="创作模板 模板 分镜 脚本">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/hsck-muban19/400/300" width="400" height="300" loading="lazy" alt="创作模板分镜脚本版式">
+              <span class="tag-tl">创作模板</span>
+            </div>
+            <div class="card-body">
+              <h3>短视频分镜模板 · 12 套版式</h3>
+              <div class="tagline"><span class="tag b">分镜</span><span class="tag">脚本</span><span class="tag">模板</span></div>
+              <p class="desc">从 15 秒口播到 3 分钟讲解的版式集合，每套给出镜头数、时长建议与字幕位置，可直接套用改文案。</p>
+              <div class="card-foot"><span class="hot">热度 4,970</span><span class="score">8.3</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-key="字体授权对照 素材库 字体 授权">
+            <div class="card-thumb">
+              <img src="https://picsum.photos/seed/hsck-ziti06/400/300" width="400" height="300" loading="lazy" alt="字体授权对照表排版示例">
+              <span class="tag-tl">素材库</span>
+            </div>
+            <div class="card-body">
+              <h3>字体授权对照表 · 商用清单</h3>
+              <div class="tagline"><span class="tag b">字体</span><span class="tag">授权</span><span class="tag">清单</span></div>
+              <p class="desc">汇总 90 款常用中文字体的可商用状态与限制条件，标注了哪些仅限个人使用、哪些需随项目署名。</p>
+              <div class="card-foot"><span class="hot">热度 4,610</span><span class="score">8.7</span></div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 最新更新 -->
+    <section class="block" id="updates">
+      <div class="block-h">
+        <div class="t">
+          <h2>最新更新与动态</h2>
+          <span class="sub">近两周的归档、修订与解封记录</span>
+        </div>
+        <span class="chip">同步于 2026-11-29</span>
+      </div>
+      <div class="block-b">
+        <div class="upd-list">
+          <div class="upd-item" data-key="深海异常信号档案 第 6 集">
+            <span class="upd-time">11-28</span>
+            <div class="upd-main">
+              <h4>《深海异常信号档案》第 6 集修复版上线</h4>
+              <p>替换了旧版音轨，补齐 11 分钟原缺失片段，字幕同步重新校对。</p>
+            </div>
+            <span class="upd-badge new">新增</span>
+          </div>
+          <div class="upd-item" data-key="便携剪辑整合包 版本说明">
+            <span class="upd-time">11-27</span>
+            <div class="upd-main">
+              <h4>便携剪辑整合包补充「轻量线 / 完整线」版本说明</h4>
+              <p>两条线在解码器与字幕模块上的差异已逐项列出，附占用空间对照。</p>
+            </div>
+            <span class="upd-badge fix">修订</span>
+          </div>
+          <div class="upd-item" data-key="影史片单 1960 2000">
+            <span class="upd-time">11-26</span>
+            <div class="upd-main">
+              <h4>影史片单合集增补 18 部 1970 年代作品</h4>
+              <p>同步标注现存版本与字幕错位点，片单总数由 102 部增至 120 部。</p>
+            </div>
+            <span class="upd-badge new">新增</span>
+          </div>
+          <div class="upd-item" data-key="线性图标素材库 授权">
+            <span class="upd-time">11-25</span>
+            <div class="upd-main">
+              <h4>线性图标素材库更新授权说明</h4>
+              <p>明确可商用范围与署名要求，新增一份英文授权摘要。</p>
+            </div>
+            <span class="upd-badge fix">修订</span>
+          </div>
+          <div class="upd-item" data-key="速通路线档案 分段计时">
+            <span class="upd-time">11-24</span>
+            <div class="upd-main">
+              <h4>速通路线档案第 4、7 段容错区间调整</h4>
+              <p>按新版本计时规则重算，两段的关键操作提示同步更新。</p>
+            </div>
+            <span class="upd-badge hot">热门</span>
+          </div>
+          <div class="upd-item" data-key="知识问答集 冷知识">
+            <span class="upd-time">11-23</span>
+            <div class="upd-main">
+              <h4>知识问答集新增「海洋声学」主题 42 条</h4>
+              <p>与影视档案方向联动，附出处提示与相关条目跳转。</p>
+            </div>
+            <span class="upd-badge new">新增</span>
+          </div>
+          <div class="upd-item" data-key="分镜模板 15 秒口播">
+            <span class="upd-time">11-21</span>
+            <div class="upd-main">
+              <h4>短视频分镜模板补充 15 秒口播版式</h4>
+              <p>给出 5 个镜头位与字幕安全区，适配竖屏发布。</p>
+            </div>
+            <span class="upd-badge new">新增</span>
+          </div>
+          <div class="upd-item" data-key="字体授权对照表 商用">
+            <span class="upd-time">11-20</span>
+            <div class="upd-main">
+              <h4>字体授权对照表新增 12 款开源中文字体</h4>
+              <p>标注 SIL 开源协议适用范围，替换了 3 条过期授权信息。</p>
+            </div>
+            <span class="upd-badge fix">修订</span>
+          </div>
+          <div class="upd-item" data-key="离线整合包 校验">
+            <span class="upd-time">11-19</span>
+            <div class="upd-main">
+              <h4>38 个离线整合包完成一致性校验</h4>
+              <p>其中 4 个因依赖缺失被降权，目录页已标出原因。</p>
+            </div>
+            <span class="upd-badge fix">校验</span>
+          </div>
+          <div class="upd-item" data-key="版本对照库 维护线">
+            <span class="upd-time">11-18</span>
+            <div class="upd-main">
+              <h4>版本对照库新增「长期维护线」标记</h4>
+              <p>对连续 3 个月有更新的整合包加标，便于区分一次性打包与持续维护。</p>
+            </div>
+            <span class="upd-badge new">新增</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 分类入口 -->
+    <section class="block" id="cats">
+      <div class="block-h">
+        <div class="t">
+          <h2>分类入口</h2>
+          <span class="sub">按垂类进入对应目录，共 8 个主分类</span>
+        </div>
+        <a class="more" href="#rel">延伸方向 →</a>
+      </div>
+      <div class="block-b">
+        <div class="cat-grid">
+          <a class="cat-item" href="#picks" data-key="影视档案 剧集 纪录片"><strong>影视档案</strong><span>剧集 · 纪录片 · 修复版</span></a>
+          <a class="cat-item" href="#picks" data-key="工具整合包 便携 免安装"><strong>工具整合包</strong><span>便携版 · 免安装 · 依赖完整</span></a>
+          <a class="cat-item" href="#picks" data-key="设计素材库 字体 图标"><strong>设计素材库</strong><span>字体 · 图标 · 纹理模板</span></a>
+          <a class="cat-item" href="#picks" data-key="速通资源 路线 计时"><strong>速通资源</strong><span>路线档案 · 分段计时</span></a>
+          <a class="cat-item" href="#picks" data-key="知识问答集 冷知识"><strong>知识问答集</strong><span>冷知识 · 主题索引</span></a>
+          <a class="cat-item" href="#picks" data-key="创作模板 分镜 脚本"><strong>创作模板</strong><span>分镜 · 脚本 · 版式</span></a>
+          <a class="cat-item" href="#updates" data-key="版本对照库 维护线"><strong>版本对照库</strong><span>轻量线 · 完整线 · 维护线</span></a>
+          <a class="cat-item" href="#rank" data-key="仓库榜单 热度"><strong>仓库榜单</strong><span>热度 · 校验状态 · 更新</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 深度解析 -->
+    <section class="block deep" id="deep">
+      <div class="block-h">
+        <div class="t">
+          <h2>深度解析：同一类资源的三条版本线</h2>
+          <span class="sub">轻量线、完整线与长期维护线到底差在哪</span>
+        </div>
+      </div>
+      <div class="block-b">
+        <h3>轻量线：为「一次性使用」做的取舍</h3>
+        <p>
+          轻量线的典型做法，是把不常用模块全部剥离，只保留主功能与必要的运行依赖。以剪辑整合包为例，轻量线通常不含素材库、预设包和附加插件，
+          解压后体积可以压到完整线的三分之一。它的好处是启动快、迁移方便，适合在借用设备或临时环境里处理一两个文件。
+          代价也很直接：遇到特殊编码、外挂字幕或非标分辨率时，往往需要额外补装模块，而补装过程本身比直接用完整线更花时间。
+        </p>
+        <h3>完整线：稳定但需要预留空间</h3>
+        <p>
+          完整线保留全部模块与预设，开箱即可覆盖绝大多数场景。判断一条完整线是否值得留，重点看三件事：
+        </p>
+        <ul>
+          <li><b>依赖是否内置</b>：运行库、解码器、语言包如果全部内置，换机器后基本不会缺件。</li>
+          <li><b>目录是否规整</b>：模块按功能分区、命名统一的整合包，后续替换单个模块的成本明显更低。</li>
+          <li><b>是否附带回滚说明</b>：有版本回滚记录的完整线，出问题时能退回上一状态，而不是整套重装。</li>
+        </ul>
+        <h3>长期维护线：更新节奏比功能多少更重要</h3>
+        <p>
+          hsck精品仓库免破解版在版本对照库里单独标记了「长期维护线」：连续三个月以上有修订记录的整合包。
+          这类条目的功能未必最多，但说明文档会跟着实际变化同步，模块失效时有人处理。对需要长期使用的场景，维护线的价值通常高于功能堆叠。
+          反过来，如果一个整合包半年没有校验记录，即使功能列表很长，也建议先放进观察区。
+        </p>
+        <div class="callout">
+          一个实用的判断顺序：先确认自己的使用频率，再决定轻量线还是完整线；接着看条目有没有维护标记；最后才比较功能清单。
+          把功能放在第一位，往往会拿到一个体积很大、但下次打开就报错的包。
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 体验指南 -->
+    <section class="block" id="guide">
+      <div class="block-h">
+        <div class="t">
+          <h2>挑选与使用路径</h2>
+          <span class="sub">从判断需求到决定去留的四个步骤</span>
+        </div>
+      </div>
+      <div class="block-b">
+        <div class="steps">
+          <div class="step">
+            <span class="step-no">1</span>
+            <div>
+              <h4>先定场景，再定类型</h4>
+              <p>问自己这次是「看」还是「做」。看片优先影视档案方向，注意画质版本与字幕匹配；做事优先工具整合包与素材库，先确认运行环境和授权范围。场景没定就翻目录，很容易收一堆用不上的条目。</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step-no">2</span>
+            <div>
+              <h4>用版本对照排除掉一半选项</h4>
+              <p>同一资源存在轻量线、完整线、维护线时，先按使用频率砍掉不合适的那条。偶尔用一次选轻量线，长期高频用选维护线，需要覆盖多种格式再考虑完整线。</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step-no">3</span>
+            <div>
+              <h4>看校验时间与说明完整度</h4>
+              <p>条目里的最后校验时间、模块清单、已知问题三项，比功能列表更能说明质量。说明里主动写出限制条件的条目，通常比只列优点的条目更可信。</p>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step-no">4</span>
+            <div>
+              <h4>比较同类条目的取舍点</h4>
+              <p>两个相似整合包之间，优先比较依赖完整度、更新频率和回滚能力，而不是谁的模块名更多。素材类条目则优先比较授权范围与命名规范，这决定后续能不能直接用于正式项目。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 FAQ -->
+    <section class="block" id="faq">
+      <div class="block-h">
+        <div class="t">
+          <h2>常见问答</h2>
+          <span class="sub">关于版本、更新与选择的高频问题</span>
+        </div>
+      </div>
+      <div class="block-b">
+        <div class="faq">
+          <details class="fq">
+            <summary>仓库类资源一般多久更新一次？</summary>
+            <div class="ans">主目录按周同步，固定在每周三整理新增条目与修订记录。整合包类条目没有统一节奏，取决于维护者，所以目录里会标注最后校验时间；影视档案方向通常跟着修复版或字幕校对进度更新，间隔从几天到几个月不等。</div>
+          </details>
+          <details class="fq">
+            <summary>轻量线和完整线到底该选哪个？</summary>
+            <div class="ans">看使用频率和场景稳定性。只在临时设备上处理一两个文件，轻量线更省事；需要长期覆盖多种格式、经常换机器，完整线的内置依赖能省掉大量补装时间。两者不是好坏关系，而是取舍不同。</div>
+          </details>
+          <details class="fq">
+            <summary>第一次接触这类目录，从哪个条目开始看比较好？</summary>
+            <div class="ans">建议从「影视档案 · 影史片单合集」或「工具整合包 · 轻量线」入手。前者结构清晰、判断标准直观，后者体积小、试错成本低。先建立对版本差异的感觉，再去看完整线和维护线会更容易分辨。</div>
+          </details>
+          <details class="fq">
+            <summary>版本对照库里的「长期维护线」是怎么判定的？</summary>
+            <div class="ans">以连续三个月以上存在修订记录为标准，包括模块替换、说明更新和问题修复。标记只反映更新节奏，不代表功能最全；功能清单和维护状态要分开看。</div>
+          </details>
+          <details class="fq">
+            <summary>素材库标注「可商用」就一定没有风险吗？</summary>
+            <div class="ans">不等于零风险。可商用标注通常指素材本身授权允许商业使用，但具体限制各有不同，比如是否需要署名、是否限制二次分发、是否排除某些行业。使用前应看条目附带的授权摘要，涉及正式项目时以原始授权文本为准。</div>
+          </details>
+          <details class="fq">
+            <summary>速通路线档案里的分段计时怎么用？</summary>
+            <div class="ans">先按分段把整条路线跑通，再逐段对照容错区间压缩时间。档案给出的是关键操作与允许误差范围，不是唯一解；不同版本规则变化时，容错区间会同步调整，使用前留意条目的更新时间。</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 用户评论 -->
+    <section class="block" id="comments">
+      <div class="block-h">
+        <div class="t">
+          <h2>用户评论</h2>
+          <span class="sub">来自目录使用者的具体反馈</span>
+        </div>
+      </div>
+      <div class="block-b">
+        <div class="cm-grid">
+          <div class="cm"><div class="cm-top"><span class="avatar" style="background:#1f6feb">林</span><span class="cm-name">林间旧磁带</span><span class="cm-time">11-28</span></div><p>《深海异常信号档案》第 6 集补齐的那段确实关键，之前看旧版一直觉得结尾跳得厉害，现在顺了。</p></div>
+          <div class="cm"><div class="cm-top"><span class="avatar" style="background:#e8590c">陈</span><span class="cm-name">陈默不默</span><span class="cm-time">11-28</span></div><p>便携剪辑整合包我选的是轻量线，临时出差剪个 3 分钟短片完全够。就是外挂字幕那块还是得补模块。</p></div>
+          <div class="cm"><div class="cm-top"><span class="avatar" style="background:#0f9d76">周</span><span class="cm-name">周末补片人</span><span class="cm-time">11-27</span></div><p>影史片单合集里标注字幕错位点这个做法很实用，省了我一条条对时间轴的功夫。</p></div>
+          <div class="cm"><div class="cm-top"><span class="avatar" style="background:#7c3aed">许</span><span class="cm-name">许工的设计台</span><span class="cm-time">11-27</span></div><p>线性图标那套命名规范做得不错，直接接到项目里不用重命名。授权摘要也写得清楚。</p></div>
+          <div class="cm"><div class="cm-top"><span class="avatar" style="background:#0e7490">赵</span><span class="cm-name">赵四跑图</span><span class="cm-time">11-26</span></div><p>速通第 4 段容错区间调整后我重跑了一次，确实比原来的提示更贴合当前版本。</p></div>
+          <div class="cm"><div class="cm-top"><span class="avatar" style="background:#b45309">吴</span><span class="cm-name">吴钩霜雪</span><span class="cm-time">11-26</span></div><p>问答集的出处提示有点短，有些条目想追原始来源还得自己再查一遍。整体检索体验还行。</p></div>
+          <div class="cm"><div class="cm-top"><span class="avatar" style="background:#be123c">郑</span><span class="cm-name">郑在写脚本</span><span class="cm-time">11-25</span></div><p>分镜模板的 15 秒口播版式我改了两版就用上了，镜头位给得很具体，不用从空白开始想。</p></div>
+          <div class="cm"><div class="cm-top"><span class="avatar" style="background:#1f6feb">孙</span><span class="cm-name">孙半仙加班中</span><span class="cm-time">11-25</span></div><p>字体授权对照表帮我避了个坑，本来以为某款可以随便用，看了限制条件才发现要署名。</p></div>
+          <div class="cm"><div class="cm-top"><span class="avatar" style="background:#0f9d76">何</span><span class="cm-name">何处不相逢</span><span class="cm-time">11-24</span></div><p>完整线整合包体积是真的大，但换了两台机器都没缺件，这点比省空间重要。</p></div>
+          <div class="cm"><div class="cm-top"><span class="avatar" style="background:#e8590c">马</span><span class="cm-name">马甲线没练成</span><span class="cm-time">11-24</span></div><p>希望版本对照库能再加一列「已知问题」，现在有些说明藏在条目详情里，翻起来费劲。</p></div>
+          <div class="cm"><div class="cm-top"><span class="avatar" style="background:#7c3aed">冯</span><span class="cm-name">冯唐易老</span><span class="cm-time">11-23</span></div><p>片单合集的年代划分挺细，1970 年代那批补得很及时，正好在做一个主题片单。</p></div>
+          <div class="cm"><div class="cm-top"><span class="avatar" style="background:#0e7490">蒋</span><span class="cm-name">蒋讲两句</span><span class="cm-time">11-23</span></div><p>长期维护线的标记很有用，我现在优先看这个，功能多少倒是次要的。</p></div>
+          <div class="cm"><div class="cm-top"><span class="avatar" style="background:#b45309">韩</span><span class="cm-name">韩梅梅的硬盘</span><span class="cm-time">11-22</span></div><p>38 个离线整合包校验那次降权 4 个，我正好之前下载过其中两个，确实缺依赖。</p></div>
+          <div class="cm"><div class="cm-top"><span class="avatar" style="background:#be123c">曹</span><span class="cm-name">曹小满</span><span class="cm-time">11-22</span></div><p>整体条目质量参差，但说明写得清楚的那几条确实省时间，建议继续把说明当成筛选门槛。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 相关资讯 -->
+    <section class="block" id="news">
+      <div class="block-h">
+        <div class="t">
+          <h2>相关资讯</h2>
+          <span class="sub">目录与社区层面的近期变化</span>
+        </div>
+      </div>
+      <div class="block-b">
+        <div class="news-list">
+          <article class="news-item" data-key="整合包 依赖 校验">
+            <img src="https://picsum.photos/seed/hsck-news01/600/400" width="600" height="400" loading="lazy" alt="整合包依赖校验流程示意">
+            <div>
+              <h4>离线整合包新增依赖校验环节，4 个条目被降权</h4>
+              <p class="news-meta">2026-11-19 · 目录维护</p>
+              <p>校验覆盖运行库、解码器与语言包三类依赖，缺失项会在条目页直接标出原因，不再只写「可用」。</p>
+            </div>
+          </article>
+          <article class="news-item" data-key="版本对照库 维护线">
+            <img src="https://picsum.photos/seed/hsck-news02/600/400" width="600" height="400" loading="lazy" alt="版本对照库界面示意">
+            <div>
+              <h4>版本对照库引入「长期维护线」标记</h4>
+              <p class="news-meta">2026-11-18 · 功能调整</p>
+              <p>连续三个月有修订记录的整合包将获得标记，帮助区分一次性打包与持续维护的条目。</p>
+            </div>
+          </article>
+          <article class="news-item" data-key="影视档案 修复版 字幕">
+            <img src="https://picsum.photos/seed/hsck-news03/600/400" width="600" height="400" loading="lazy" alt="影视档案修复版字幕校对场景">
+            <div>
+              <h4>影视档案方向集中校对字幕，新增错位标注</h4>
+              <p class="news-meta">2026-11-16 · 内容更新</p>
+              <p>本批涉及 26 部作品，重点处理片头曲与对白节奏不一致的问题，标注结果同步到片单合集。</p>
+            </div>
+          </article>
+          <article class="news-item" data-key="素材库 授权 商用">
+            <img src="https://picsum.photos/seed/hsck-news04/600/400" width="600" height="400" loading="lazy" alt="素材授权说明文档排版">
+            <div>
+              <h4>素材库授权说明改版，可商用范围逐项列明</h4>
+              <p class="news-meta">2026-11-14 · 规则调整</p>
+              <p>新格式把署名要求、二次分发限制和行业排除条款分开陈述，减少因理解偏差导致的误用。</p>
+            </div>
+          </article>
+          <article class="news-item" data-key="速通 规则 计时">
+            <img src="https://picsum.photos/seed/hsck-news05/600/400" width="600" height="400" loading="lazy" alt="速通计时规则说明图">
+            <div>
+              <h4>速通计时规则微调，路线档案同步重算</h4>
+              <p class="news-meta">2026-11-12 · 规则变化</p>
+              <p>分段计时标准改为按关键节点计，部分路线的容错区间因此放宽，档案已更新对应段落。</p>
+            </div>
+          </article>
+          <article class="news-item" data-key="问答集 主题索引">
+            <img src="https://picsum.photos/seed/hsck-news06/600/400" width="600" height="400" loading="lazy" alt="知识问答集主题索引页">
+            <div>
+              <h4>知识问答集新增主题索引，检索改为两级</h4>
+              <p class="news-meta">2026-11-10 · 功能调整</p>
+              <p>先按主题再按关键词检索，冷知识类条目命中率提升，出处提示同步补全。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 相关推荐 -->
+    <section class="block" id="rel">
+      <div class="block-h">
+        <div class="t">
+          <h2>相关推荐</h2>
+          <span class="sub">延伸方向与具体条目，便于继续查阅</span>
+        </div>
+      </div>
+      <div class="block-b">
+        <div class="rel-grid">
+          <a class="rel-item" href="#deep" data-key="轻量线 完整线 对照"><i>01</i>轻量线与完整线对照</a>
+          <a class="rel-item" href="#updates" data-key="维护线 更新记录"><i>02</i>长期维护线更新记录</a>
+          <a class="rel-item" href="#picks" data-key="字幕错位 标注"><i>03</i>字幕错位标注方法</a>
+          <a class="rel-item" href="#picks" data-key="字体 授权 摘要"><i>04</i>字体授权摘要清单</a>
+          <a class="rel-item" href="#guide" data-key="依赖完整度 判断"><i>05</i>依赖完整度怎么判断</a>
+          <a class="rel-item" href="#picks" data-key="分段计时 容错"><i>06</i>分段计时与容错区间</a>
+          <a class="rel-item" href="#picks" data-key="分镜模板 口播"><i>07</i>15 秒口播分镜版式</a>
+          <a class="rel-item" href="#faq" data-key="降权 校验"><i>08</i>条目降权与校验规则</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11 榜单 -->
+    <section class="block" id="rank">
+      <div class="block-h">
+        <div class="t">
+          <h2>仓库热度榜</h2>
+          <span class="sub">按近 30 天查阅量与校验状态综合排序</span>
+        </div>
+      </div>
+      <div class="block-b">
+        <div class="rank-list">
+          <div class="rank" data-key="深海异常信号档案"><span class="rank-no">1</span><div><h4>深海异常信号档案</h4><p>影视档案 · 修复版 · 已校验</p></div><span class="rank-bar"><i style="width:96%"></i></span></div>
+          <div class="rank" data-key="便携剪辑整合包"><span class="rank-no">2</span><div><h4>便携剪辑整合包 · 轻量线</h4><p>工具整合 · 免安装 · 已校验</p></div><span class="rank-bar"><i style="width:89%"></i></span></div>
+          <div class="rank" data-key="影史片单合集"><span class="rank-no">3</span><div><h4>影史片单合集 1960—2000</h4><p>影视档案 · 片单 · 已校验</p></div><span class="rank-bar"><i style="width:81%"></i></span></div>
+          <div class="rank" data-key="字体授权对照表"><span class="rank-no">4</span><div><h4>字体授权对照表</h4><p>素材库 · 商用清单 · 已校验</p></div><span class="rank-bar"><i style="width:74%"></i></span></div>
+          <div class="rank" data-key="线性图标素材库"><span class="rank-no">5</span><div><h4>线性图标素材库</h4><p>素材库 · SVG · 已校验</p></div><span class="rank-bar"><i style="width:68%"></i></span></div>
+          <div class="rank" data-key="速通路线档案"><span class="rank-no">6</span><div><h4>速通路线档案 · 分段计时</h4><p>速通资源 · 路线 · 已校验</p></div><span class="rank-bar"><i style="width:61%"></i></span></div>
+          <div class="rank" data-key="知识问答集"><span class="rank-no">7</span><div><h4>知识问答集 · 冷知识 600 条</h4><p>问答集 · 主题索引 · 已校验</p></div><span class="rank-bar"><i style="width:55%"></i></span></div>
+          <div class="rank" data-key="短视频分镜模板"><span class="rank-no">8</span><div><h4>短视频分镜模板 12 套</h4><p>创作模板 · 版式 · 已校验</p></div><span class="rank-bar"><i style="width:47%"></i></span></div>
+          <div class="rank" data-key="完整线整合包"><span class="rank-no">9</span><div><h4>剪辑整合包 · 完整线</h4><p>工具整合 · 依赖内置 · 观察中</p></div><span class="rank-bar"><i style="width:39%"></i></span></div>
+          <div class="rank" data-key="素材授权摘要"><span class="rank-no">10</span><div><h4>素材授权摘要合集</h4><p>素材库 · 规则 · 已校验</p></div><span class="rank-bar"><i style="width:33%"></i></span></div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- 右辅助栏 -->
+  <aside class="side-r" aria-label="辅助信息">
+    <div class="panel">
+      <div class="panel-h">目录速览 <span>TOP 6</span></div>
+      <div class="mini-list">
+        <a href="#picks"><span class="n">1</span><span class="tx">深海异常信号档案<span>影视档案 · 9.1 分</span></span></a>
+        <a href="#picks"><span class="n">2</span><span class="tx">便携剪辑整合包<span>工具整合 · 轻量线</span></span></a>
+        <a href="#picks"><span class="n">3</span><span class="tx">影史片单合集<span>120 部 · 修复版</span></span></a>
+        <a href="#picks"><span class="n">4</span><span class="tx">线性图标素材库<span>1,400 枚 · 可商用</span></span></a>
+        <a href="#picks"><span class="n">5</span><span class="tx">速通路线档案<span>9 段 · 分段计时</span></span></a>
+        <a href="#picks"><span class="n">6</span><span class="tx">字体授权对照表<span>90 款 · 商用清单</span></span></a>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-h">更新流 <span>近 7 天</span></div>
+      <div class="feed">
+        <div class="feed-row"><i></i><span><b>11-28</b> 第 6 集修复版补齐 11 分钟片段</span></div>
+        <div class="feed-row"><i></i><span><b>11-27</b> 整合包补充轻量线与完整线差异</span></div>
+        <div class="feed-row"><i></i><span><b>11-26</b> 片单增补 18 部 1970 年代作品</span></div>
+        <div class="feed-row"><i></i><span><b>11-25</b> 图标库授权说明改版</span></div>
+        <div class="feed-row"><i></i><span><b>11-24</b> 速通第 4、7 段容错区间调整</span></div>
+        <div class="feed-row"><i></i><span><b>11-23</b> 问答集新增海洋声学 42 条</span></div>
+      </div>
+    </div>
+
+    <div class="side-cta">
+      <h4>先看挑选指南</h4>
+      <p>不确定该选轻量线还是完整线？指南把判断顺序拆成四步，读完再翻目录会省很多时间。</p>
+      <a href="#guide">打开指南</a>
+    </div>
+
+    <div class="panel">
+      <div class="panel-h">说明 <span>关于目录</span></div>
+      <div class="feed" style="font-size:12.3px;color:var(--ink-3);line-height:1.7">
+        <p>本目录仅整理公开可查的资源类型与版本信息，不提供下载通道，也不代表任何官方身份。</p>
+        <p style="margin-top:8px">条目中的热度、评分与时间为示例信息，用于展示目录结构；具体授权与版权归属以原始发布方为准。</p>
+      </div>
+    </div>
+  </aside>
+
+</div>
+</main>
+
+<!-- 页尾 -->
+<footer class="site-foot">
+  <div class="foot-in">
+    <div class="foot-brand">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="36" height="36" rx="9" fill="#1f6feb"/>
+          <rect x="10" y="11" width="20" height="4" rx="2" fill="#fff" opacity=".92"/>
+          <rect x="10" y="18" width="13" height="4" rx="2" fill="#fff" opacity=".62"/>
+          <rect x="10" y="25" width="17" height="4" rx="2" fill="#fff" opacity=".38"/>
+          <circle cx="29" cy="27" r="4" fill="#ff6b35"/>
+        </svg>
+        <span class="brand-txt">
+          <span class="brand-name">hsck精品仓库免破解版</span>
+          <span class="brand-sub">HSCK REPO INDEX</span>
+        </span>
+      </div>
+      <p>以分类合集、版本对照与维护状态为核心的资源目录，帮助使用者在动手之前判断条目是否值得留存。</p>
+    </div>
+    <div class="foot-col">
+      <h5>内容分类</h5>
+      <ul>
+        <li><a href="#picks">影视档案</a></li>
+        <li><a href="#picks">工具整合包</a></li>
+        <li><a href="#picks">设计素材库</a></li>
+        <li><a href="#picks">速通资源</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h5>参考栏目</h5>
+      <ul>
+        <li><a href="#deep">版本解析</a></li>
+        <li><a href="#guide">挑选指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#rank">仓库榜单</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h5>更新与其他</h5>
+      <ul>
+        <li><a href="#updates">更新日志</a></li>
+        <li><a href="#news">相关资讯</a></li>
+        <li><a href="#comments">用户评论</a></li>
+        <li><a href="#rel">延伸方向</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bar">
+    <span class="disc">数据说明：页面中的条目名称、热度、评分与时间为示例内容，用于呈现目录结构；授权与版权归属以原始发布方说明为准。</span>
+    <span>© 2026 hsck精品仓库免破解版 · 目录索引</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 菜单 */
+  var menuBtn = document.getElementById('menuBtn');
+  var headNav = document.getElementById('headNav');
+  if(menuBtn && headNav){
+    menuBtn.addEventListener('click', function(){
+      var open = headNav.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    headNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        headNav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+      }
+    });
+    document.addEventListener('keydown', function(e){
+      if(e.key === 'Escape' && headNav.classList.contains('open')){
+        headNav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded','false');
+        menuBtn.focus();
+      }
+    });
+  }
+
+  /* 本地查找 / 筛选 */
+  var input = document.getElementById('siteSearch');
+  var state = document.getElementById('srState');
+  var items = Array.prototype.slice.call(document.querySelectorAll('[data-key]'));
+
+  function clearState(){
+    if(state){ state.classList.remove('on'); state.textContent = ''; }
+  }
+
+  function reset(){
+    items.forEach(function(el){ el.removeAttribute('data-hide'); });
+    clearState();
+  }
+
+  function run(){
+    var q = (input.value || '').trim().toLowerCase();
+    if(!q){ reset(); return; }
+    var hit = 0;
+    items.forEach(function(el){
+      var key = (el.getAttribute('data-key') || '').toLowerCase();
+      var text = (el.textContent || '').toLowerCase();
+      var ok = key.indexOf(q) > -1 || text.indexOf(q) > -1;
+      if(ok){ el.removeAttribute('data-hide'); hit++; }
+      else { el.setAttribute('data-hide','1'); }
+    });
+    if(state){
+      state.textContent = hit > 0
+        ? '找到 ' + hit + ' 条与「' + input.value.trim() + '」相关的条目，已隐藏其余内容。'
+        : '没有找到与「' + input.value.trim() + '」匹配的条目，可以试试「整合包」「片单」「字体」「速通」等词。';
+      state.classList.add('on');
+    }
+  }
+
+  if(input){
+    var timer = null;
+    input.addEventListener('input', function(){
+      clearTimeout(timer);
+      timer = setTimeout(run, 180);
+    });
+    input.addEventListener('keydown', function(e){
+      if(e.key === 'Escape'){ input.value=''; reset(); }
+    });
+  }
+})();
+</script>
+</body>
+  </html>
